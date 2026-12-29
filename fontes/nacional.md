@@ -95,7 +95,7 @@ Os PDFs são imagem: passe pela leitura automática (`ferramentas/pdf_texto.py`)
 
 | Fonte | Para quê | Situação |
 |---|---|---|
-| [Slave Societies Digital Archive](https://archive.slavesocieties.org/?collection=brazil) | Livros de igreja fotografados | conferido |
+| [Slave Societies Digital Archive](https://archive.slavesocieties.org/?collection=brazil) | Livros de igreja e inventários fotografados; serve de espelho aberto do EAP627 de São João do Cariri-PB, sem verificação humana. Detalhes no [guia da Paraíba](paraiba.md) | usado |
 | [Cartas de alforria da Bahia](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LIIZXU) | Planilha, 1800 a 1850 | não testado: o site pediu verificação |
 | [Slave Voyages](https://www.slavevoyages.org) | Viagens do tráfico | conferido |
 
